@@ -1,0 +1,25 @@
+# Docker volume (PostgreSQL data)
+pgdata/
+
+# OS
+.DS_Store
+
+# Backend (Gradle / Java)
+backend/.gradle/
+backend/build/
+backend/bin/
+backend/out/
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Env
+.env
+.env.local
